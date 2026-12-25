@@ -1,4 +1,4 @@
-# DE-8. Потоковая обработка заказов в Kafka
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/3da910b6-592a-4ce7-a512-52fe2ab39154" /># DE-8. Потоковая обработка заказов в Kafka
 
 Практика по потоковой обработке: `producer.py` шлет события заказов в Kafka,
 `consumer.py` проверяет схему, дедуплицирует, считает минутные агрегаты и пишет в PostgreSQL.
@@ -101,5 +101,9 @@ producer.py -> Kafka (topic orders, 3 partitions, key = customer_id) -> consumer
 
 ## Дашборд
 
-Скриншот дашборда приложен в отчете (Streamlit показывает processed, долю дублей ~1.02%,
+Скриншот дашборда приложен ниже (Streamlit показывает processed, долю дублей ~1.02%,
 DLQ ~0.49%, late и график выручки по минутам).
+<img width="1920" height="881" alt="Снимок экрана (365)" src="https://github.com/user-attachments/assets/12456457-34fc-4c34-a3ed-d2c3b625a8d5" />
+<img width="1920" height="1051" alt="Снимок экрана (366)" src="https://github.com/user-attachments/assets/d290e91d-6fd9-4e09-99f3-d52fbe94ebe3" />
+
+
