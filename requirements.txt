@@ -1,0 +1,6 @@
+confluent-kafka
+psycopg[binary]
+python-dotenv
+streamlit
+streamlit-autorefresh
+pandas
