@@ -1,4 +1,4 @@
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/3da910b6-592a-4ce7-a512-52fe2ab39154" /># DE-8. Потоковая обработка заказов в Kafka
+# DE-8. Потоковая обработка заказов в Kafka
 
 Практика по потоковой обработке: `producer.py` шлет события заказов в Kafka,
 `consumer.py` проверяет схему, дедуплицирует, считает минутные агрегаты и пишет в PostgreSQL.
